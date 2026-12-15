@@ -1,0 +1,13 @@
+{
+  "name": "md-deadlinks",
+  "version": "0.1.0",
+  "description": "Find broken links inside Markdown files, offline: missing files and images, anchors that match no heading, undefined references, wrong letter case. No dependencies.",
+  "license": "MIT",
+  "bin": { "md-deadlinks": "bin/md-deadlinks.js" },
+  "main": "lib/deadlinks.js",
+  "files": ["bin", "lib", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["markdown", "links", "readme", "docs", "cli", "ci", "lint"],
+  "repository": { "type": "git", "url": "git+https://github.com/gitwithkamran/md-deadlinks.git" }
+}
